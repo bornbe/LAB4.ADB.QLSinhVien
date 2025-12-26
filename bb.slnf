@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "LAB4.sln",
+    "projects": [
+      "LAB4.csproj"
+    ]
+  }
+}
